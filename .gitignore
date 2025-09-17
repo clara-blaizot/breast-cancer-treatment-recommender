@@ -1,0 +1,21 @@
+# Environnements virtuels
+.venv/
+venv/
+__pycache__/
+*.pyc
+.venv311/
+.venv/
+
+# VS Code
+.vscode/
+
+# Fichiers système macOS
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dossiers temporaires
+*.logdoc_embeddings.pkl
+embed_documents.py
+doc_embeddings.pkl
